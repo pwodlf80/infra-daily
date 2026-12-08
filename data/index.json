@@ -1,6 +1,12 @@
 {
  "issues": [
   {
+   "date": "2026-12-09",
+   "status": "final",
+   "issue_no": 2,
+   "title": "[인프라운영팀 Daily Newsletter] NHN페이코 606만 명 정보유출 외"
+  },
+  {
    "date": "2026-12-08",
    "status": "final",
    "issue_no": 1,
