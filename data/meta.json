@@ -7,7 +7,7 @@
  "team": "하나캐피탈 인프라운영팀",
  "news_title": "IT 인프라 동향",
  "data_tab": false,
- "telegram": "",
+ "telegram": "hc_infra_daily",
  "send_at": "08:45",
  "web_url": "https://pwodlf80.github.io/infra-daily",
  "hub_url": ""
