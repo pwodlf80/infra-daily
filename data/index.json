@@ -1,6 +1,12 @@
 {
  "issues": [
   {
+   "date": "2026-12-15",
+   "status": "final",
+   "issue_no": 6,
+   "title": "[인프라운영팀 Daily Newsletter] MS 애저 스토리지 장애, 서울·부산 리전 영향 외"
+  },
+  {
    "date": "2026-12-14",
    "status": "final",
    "issue_no": 5,
