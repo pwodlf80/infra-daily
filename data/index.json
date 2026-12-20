@@ -1,6 +1,12 @@
 {
  "issues": [
   {
+   "date": "2026-12-21",
+   "status": "final",
+   "issue_no": 10,
+   "title": "[인프라운영팀 Daily Newsletter] 4대 은행 해킹, 법정 평가 밖 업무시스템서 발생 외"
+  },
+  {
    "date": "2026-12-18",
    "status": "final",
    "issue_no": 9,
