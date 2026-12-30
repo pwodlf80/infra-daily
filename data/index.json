@@ -1,6 +1,12 @@
 {
  "issues": [
   {
+   "date": "2026-12-31",
+   "status": "final",
+   "issue_no": 17,
+   "title": "[인프라운영팀 Daily Newsletter] 금융위, AI 에이전트 금융거래 1분기 실증 외"
+  },
+  {
    "date": "2026-12-30",
    "status": "final",
    "issue_no": 16,
